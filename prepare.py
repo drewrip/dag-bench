@@ -37,8 +37,14 @@ def main():
     parser.add_argument("--skip-data-gen", action="store_true", help="Skip data generation step.")
     parser.add_argument("--no-constraints", action="store_true",
                         help="Generate data without primary/foreign key constraints (faster).")
-    
+    parser.add_argument("--micro-sinks", type=int, choices=range(1, 17), metavar="N",
+                        help="Number of sink models (1-16) each microbenchmark m01-m08 enables over its "
+                             "shared view. Sets DAGBENCH_MICRO_SINKS for every dbt command "
+                             "(default: the environment's value, else 3).")
+
     args = parser.parse_args()
+    if args.micro_sinks is not None:
+        os.environ["DAGBENCH_MICRO_SINKS"] = str(args.micro_sinks)
 
     # Load projects from projects.yaml
     try:

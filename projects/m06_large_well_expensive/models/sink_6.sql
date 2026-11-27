@@ -1,0 +1,4 @@
+{{ config(enabled=dagbench_micro_sink_enabled(6)) }}
+select count(*) as n, sum(revenue) as revenue, max(rolling_revenue) as rolling_revenue
+from {{ ref('common_node') }}
+where supplier_no between 26 and 30

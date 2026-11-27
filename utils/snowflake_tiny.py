@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tiny reference inputs for the Snowflake logic checks.
 
-  python -m utils.snowflake_tiny prepare p01_iot m01_bad_view_mat ...
+  python -m utils.snowflake_tiny prepare p01_iot m01_small_well_cheap ...
   python -m utils.snowflake_tiny prepare --all
 
 Copies each project's fixed tiny input to projects/<p>/data/tiny/warehouse.duckdb.
@@ -24,10 +24,10 @@ CACHE = ROOT / "dbgen" / ".cache"
 # (tests include not_empty):
 # - p02's generator can't do sf=0.001 (empty-range panic): 0.005 (~228k rows);
 # - p09 at 0.001 hits 0/0 -> NaN -> DECIMAL cast error: 0.005;
-# - p01 and m01/m02/m03/m05 share p1 sf=0.01 (429k readings); on Snowflake the
-#   m-projects read p01's schema, so it is loaded once;
-# - m04/m06 select nothing below sf=0.1 (4.3M readings); they share their own
-#   schema DAGBENCH_P01_IOT_SF0_1.
+# - p01: sf=0.01 (429k readings);
+# - the microbenchmarks m01-m08 share TPC-H sf=0.01 (60k lineitem rows, 100
+#   suppliers; every sink is non-empty there). On Snowflake they all read
+#   DAGBENCH_TPCH, so it is loaded once.
 TINY = {
     "p01_iot": "p1_sf0_01",
     "p02_adtech": "p2_sf0_005",
@@ -47,12 +47,14 @@ TINY = {
     "p13_snowflake": "p13_snowflake_v2",
     # Tuva's `small` input with pruned reference data (utils/tuva_data.py build_tiny).
     "p11_tuva": "p11_tiny",
-    "m01_bad_view_mat": "p1_sf0_01",
-    "m02_hidden_view_mat": "p1_sf0_01",
-    "m03_good_shared_subplan": "p1_sf0_01",
-    "m04_bad_shared_subplan": "p1_sf0_1",
-    "m05_good_small_view_mat": "p1_sf0_01",
-    "m06_bad_small_view_mat": "p1_sf0_1",
+    "m01_small_well_cheap": "tpch_sf0_01",
+    "m02_small_well_expensive": "tpch_sf0_01",
+    "m03_small_poor_cheap": "tpch_sf0_01",
+    "m04_small_poor_expensive": "tpch_sf0_01",
+    "m05_large_well_cheap": "tpch_sf0_01",
+    "m06_large_well_expensive": "tpch_sf0_01",
+    "m07_large_poor_cheap": "tpch_sf0_01",
+    "m08_large_poor_expensive": "tpch_sf0_01",
 }
 
 
@@ -67,6 +69,10 @@ def prepare(project: str) -> Path:
         from utils.tuva_data import tiny_path as tuva_tiny  # builds the cache on first use
 
         tuva_tiny()
+    if TINY[project].startswith("tpch_sf"):
+        from utils.tpch_data import build as tpch_build  # builds the cache on first use
+
+        tpch_build(float(TINY[project][len("tpch_sf"):].replace("_", ".")))
     src = CACHE / f"{TINY[project]}.duckdb"
     if not src.exists():
         raise SystemExit(f"snowflake_tiny: {src} missing; generate it with the project's generate_data.py")

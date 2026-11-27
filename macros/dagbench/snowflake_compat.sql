@@ -1,5 +1,5 @@
 {#
-  Snowflake portability for the synthetic projects (p01-p10, m01-m06), which
+  Snowflake portability for the synthetic projects (p01-p10, m01-m08), which
   pick these up through `macro-paths: ["macros", "../../macros"]`.
 
   Contract: on every target except snowflake each macro renders the exact SQL

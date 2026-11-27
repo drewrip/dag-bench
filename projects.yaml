@@ -12,9 +12,11 @@
 - projects/p12_stripe/
 - projects/p13_snowflake/
 - projects/p14_astronomer/
-- projects/m01_bad_view_mat/
-- projects/m02_hidden_view_mat/
-- projects/m03_good_shared_subplan/
-- projects/m04_bad_shared_subplan/
-- projects/m05_good_small_view_mat/
-- projects/m06_bad_small_view_mat/
+- projects/m01_small_well_cheap/
+- projects/m02_small_well_expensive/
+- projects/m03_small_poor_cheap/
+- projects/m04_small_poor_expensive/
+- projects/m05_large_well_cheap/
+- projects/m06_large_well_expensive/
+- projects/m07_large_poor_cheap/
+- projects/m08_large_poor_expensive/

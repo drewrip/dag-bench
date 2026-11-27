@@ -1,0 +1,4 @@
+{{ config(enabled=dagbench_micro_sink_enabled(2)) }}
+select count(*) as n, sum(revenue) as revenue
+from {{ ref('common_node') }}
+where supplier_no between 6 and 10

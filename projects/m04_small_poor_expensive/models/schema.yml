@@ -1,0 +1,124 @@
+version: 2
+
+models:
+  - name: common_node
+    description: >
+      VIEW shared by sinks sink_1..sink_16 (first N enabled). size=small: Q15's group by supplier_no: one row per supplier (~0.17% of lineitem);
+      sinks=poor: each sink drops 5 suppliers (supplier_no not between ...): pushed below A but saves ~nothing;
+      cost=expensive: lineitem join orders + a per-supplier rolling window.
+    meta:
+      micro_cell: {size: small, sinks: poor, cost: expensive}
+    tests:
+      - not_empty
+
+  - name: sink_1
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_2
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_3
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_4
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_5
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_6
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_7
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_8
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_9
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_10
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_11
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_12
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_13
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_14
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_15
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+
+  - name: sink_16
+    columns:
+      - name: n
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1

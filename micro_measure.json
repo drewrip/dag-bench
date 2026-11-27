@@ -1,0 +1,1398 @@
+{
+ "sf": "10",
+ "reps": 3,
+ "results": [
+  {
+   "project": "m01_small_well_cheap",
+   "view": "a",
+   "readings": 59986052,
+   "scan_s": 0.2576529197394848,
+   "a_rows": 100000,
+   "a_fraction": 0.0016670542011999723,
+   "a_compute_s": 0.6847766279242933,
+   "a_ctas_s": 0.8251493703573942,
+   "sinks": {
+    "s01": {
+     "inline_s": 0.18998728413134813,
+     "materialized_s": 0.041755422949790955,
+     "rows": 1
+    },
+    "s02": {
+     "inline_s": 0.17708813305944204,
+     "materialized_s": 0.04175344295799732,
+     "rows": 1
+    },
+    "s03": {
+     "inline_s": 0.1749830860644579,
+     "materialized_s": 0.04168737819418311,
+     "rows": 1
+    },
+    "s04": {
+     "inline_s": 0.17303070100024343,
+     "materialized_s": 0.0417796322144568,
+     "rows": 1
+    },
+    "s05": {
+     "inline_s": 0.1750127300620079,
+     "materialized_s": 0.041758537758141756,
+     "rows": 1
+    },
+    "s06": {
+     "inline_s": 0.18221553601324558,
+     "materialized_s": 0.04184245178475976,
+     "rows": 1
+    },
+    "s07": {
+     "inline_s": 0.1918298709206283,
+     "materialized_s": 0.041840915102511644,
+     "rows": 1
+    },
+    "s08": {
+     "inline_s": 0.17735256906598806,
+     "materialized_s": 0.041720602195709944,
+     "rows": 1
+    },
+    "s09": {
+     "inline_s": 0.17575640603899956,
+     "materialized_s": 0.04191535199061036,
+     "rows": 1
+    },
+    "s10": {
+     "inline_s": 0.17496931506320834,
+     "materialized_s": 0.04173778463155031,
+     "rows": 1
+    },
+    "s11": {
+     "inline_s": 0.17486246395856142,
+     "materialized_s": 0.04177467804402113,
+     "rows": 1
+    },
+    "s12": {
+     "inline_s": 0.18079414358362556,
+     "materialized_s": 0.041731624864041805,
+     "rows": 1
+    },
+    "s13": {
+     "inline_s": 0.1789729120209813,
+     "materialized_s": 0.04175416612997651,
+     "rows": 1
+    },
+    "s14": {
+     "inline_s": 0.17500988580286503,
+     "materialized_s": 0.04172707814723253,
+     "rows": 1
+    },
+    "s15": {
+     "inline_s": 0.17550669889897108,
+     "materialized_s": 0.041657665744423866,
+     "rows": 1
+    },
+    "s16": {
+     "inline_s": 0.17218446172773838,
+     "materialized_s": 0.041867734864354134,
+     "rows": 1
+    }
+   },
+   "totals": {
+    "1": {
+     "inline": 0.23159399488940835,
+     "materialize": 0.8669047933071852,
+     "winner": "inline"
+    },
+    "2": {
+     "inline": 0.4086821279488504,
+     "materialize": 0.9086582362651825,
+     "winner": "inline"
+    },
+    "3": {
+     "inline": 0.5836652140133083,
+     "materialize": 0.9503456144593656,
+     "winner": "inline"
+    },
+    "4": {
+     "inline": 0.7566959150135517,
+     "materialize": 0.9921252466738224,
+     "winner": "inline"
+    },
+    "5": {
+     "inline": 0.9317086450755596,
+     "materialize": 1.0338837844319642,
+     "winner": "inline"
+    },
+    "6": {
+     "inline": 1.1139241810888052,
+     "materialize": 1.075726236216724,
+     "winner": "materialize"
+    },
+    "7": {
+     "inline": 1.3057540520094335,
+     "materialize": 1.1175671513192356,
+     "winner": "materialize"
+    },
+    "8": {
+     "inline": 1.4831066210754216,
+     "materialize": 1.1592877535149455,
+     "winner": "materialize"
+    },
+    "9": {
+     "inline": 1.6588630271144211,
+     "materialize": 1.2012031055055559,
+     "winner": "materialize"
+    },
+    "10": {
+     "inline": 1.8338323421776295,
+     "materialize": 1.2429408901371062,
+     "winner": "materialize"
+    },
+    "11": {
+     "inline": 2.008694806136191,
+     "materialize": 1.2847155681811273,
+     "winner": "materialize"
+    },
+    "12": {
+     "inline": 2.1894889497198164,
+     "materialize": 1.3264471930451691,
+     "winner": "materialize"
+    },
+    "13": {
+     "inline": 2.3684618617407978,
+     "materialize": 1.3682013591751456,
+     "winner": "materialize"
+    },
+    "14": {
+     "inline": 2.543471747543663,
+     "materialize": 1.4099284373223782,
+     "winner": "materialize"
+    },
+    "15": {
+     "inline": 2.718978446442634,
+     "materialize": 1.451586103066802,
+     "winner": "materialize"
+    },
+    "16": {
+     "inline": 2.8911629081703722,
+     "materialize": 1.4934538379311562,
+     "winner": "materialize"
+    }
+   }
+  },
+  {
+   "project": "m02_small_well_expensive",
+   "view": "a",
+   "readings": 59986052,
+   "scan_s": 0.26085161603987217,
+   "a_rows": 100000,
+   "a_fraction": 0.0016670542011999723,
+   "a_compute_s": 3.801294180098921,
+   "a_ctas_s": 3.915960695128888,
+   "sinks": {
+    "s01": {
+     "inline_s": 0.2087696809321642,
+     "materialized_s": 0.03339102119207382,
+     "rows": 1
+    },
+    "s02": {
+     "inline_s": 0.19996712589636445,
+     "materialized_s": 0.03347026603296399,
+     "rows": 1
+    },
+    "s03": {
+     "inline_s": 0.2001667250879109,
+     "materialized_s": 0.0334260449744761,
+     "rows": 1
+    },
+    "s04": {
+     "inline_s": 0.19174401136115193,
+     "materialized_s": 0.03342664800584316,
+     "rows": 1
+    },
+    "s05": {
+     "inline_s": 0.19170377682894468,
+     "materialized_s": 0.03338292194530368,
+     "rows": 1
+    },
+    "s06": {
+     "inline_s": 0.19513892801478505,
+     "materialized_s": 0.03345323400571942,
+     "rows": 1
+    },
+    "s07": {
+     "inline_s": 0.19665932981297374,
+     "materialized_s": 0.041711228899657726,
+     "rows": 1
+    },
+    "s08": {
+     "inline_s": 0.19168156431987882,
+     "materialized_s": 0.04176531406119466,
+     "rows": 1
+    },
+    "s09": {
+     "inline_s": 0.1917662830092013,
+     "materialized_s": 0.041694043669849634,
+     "rows": 1
+    },
+    "s10": {
+     "inline_s": 0.20012254919856787,
+     "materialized_s": 0.041734041180461645,
+     "rows": 1
+    },
+    "s11": {
+     "inline_s": 0.1918842359445989,
+     "materialized_s": 0.04168294137343764,
+     "rows": 1
+    },
+    "s12": {
+     "inline_s": 0.19176833191886544,
+     "materialized_s": 0.041795884259045124,
+     "rows": 1
+    },
+    "s13": {
+     "inline_s": 0.1916916430927813,
+     "materialized_s": 0.04172829957678914,
+     "rows": 1
+    },
+    "s14": {
+     "inline_s": 0.1917473478242755,
+     "materialized_s": 0.041788944974541664,
+     "rows": 1
+    },
+    "s15": {
+     "inline_s": 0.19195138895884156,
+     "materialized_s": 0.041675399988889694,
+     "rows": 1
+    },
+    "s16": {
+     "inline_s": 0.20006688591092825,
+     "materialized_s": 0.04174310527741909,
+     "rows": 1
+    }
+   },
+   "totals": {
+    "1": {
+     "inline": 0.25050431909039617,
+     "materialize": 3.9493517163209617,
+     "winner": "inline"
+    },
+    "2": {
+     "inline": 0.4504714449867606,
+     "materialize": 3.9828219823539257,
+     "winner": "inline"
+    },
+    "3": {
+     "inline": 0.6506381700746715,
+     "materialize": 4.016248027328402,
+     "winner": "inline"
+    },
+    "4": {
+     "inline": 0.8423821814358234,
+     "materialize": 4.049674675334245,
+     "winner": "inline"
+    },
+    "5": {
+     "inline": 1.0340859582647681,
+     "materialize": 4.083057597279549,
+     "winner": "inline"
+    },
+    "6": {
+     "inline": 1.2292248862795532,
+     "materialize": 4.116510831285268,
+     "winner": "inline"
+    },
+    "7": {
+     "inline": 1.425884216092527,
+     "materialize": 4.158222060184926,
+     "winner": "inline"
+    },
+    "8": {
+     "inline": 1.6175657804124057,
+     "materialize": 4.1999873742461205,
+     "winner": "inline"
+    },
+    "9": {
+     "inline": 1.809332063421607,
+     "materialize": 4.24168141791597,
+     "winner": "inline"
+    },
+    "10": {
+     "inline": 2.009454612620175,
+     "materialize": 4.283415459096432,
+     "winner": "inline"
+    },
+    "11": {
+     "inline": 2.201338848564774,
+     "materialize": 4.325098400469869,
+     "winner": "inline"
+    },
+    "12": {
+     "inline": 2.3931071804836392,
+     "materialize": 4.3668942847289145,
+     "winner": "inline"
+    },
+    "13": {
+     "inline": 2.5847988235764205,
+     "materialize": 4.408622584305704,
+     "winner": "inline"
+    },
+    "14": {
+     "inline": 2.776546171400696,
+     "materialize": 4.450411529280245,
+     "winner": "inline"
+    },
+    "15": {
+     "inline": 2.9684975603595376,
+     "materialize": 4.492086929269135,
+     "winner": "inline"
+    },
+    "16": {
+     "inline": 3.168564446270466,
+     "materialize": 4.533830034546554,
+     "winner": "inline"
+    }
+   }
+  },
+  {
+   "project": "m03_small_poor_cheap",
+   "view": "a",
+   "readings": 59986052,
+   "scan_s": 0.26092865131795406,
+   "a_rows": 100000,
+   "a_fraction": 0.0016670542011999723,
+   "a_compute_s": 0.6653562537394464,
+   "a_ctas_s": 0.8170458003878593,
+   "sinks": {
+    "s01": {
+     "inline_s": 0.7584987543523312,
+     "materialized_s": 0.04166071396321058,
+     "rows": 1
+    },
+    "s02": {
+     "inline_s": 0.7416510712355375,
+     "materialized_s": 0.04179070610553026,
+     "rows": 1
+    },
+    "s03": {
+     "inline_s": 0.7250445522367954,
+     "materialized_s": 0.04163832915946841,
+     "rows": 1
+    },
+    "s04": {
+     "inline_s": 0.7334319013170898,
+     "materialized_s": 0.041791803669184446,
+     "rows": 1
+    },
+    "s05": {
+     "inline_s": 0.7249671039171517,
+     "materialized_s": 0.041694276966154575,
+     "rows": 1
+    },
+    "s06": {
+     "inline_s": 0.7333365459926426,
+     "materialized_s": 0.041695878840982914,
+     "rows": 1
+    },
+    "s07": {
+     "inline_s": 0.7210940239019692,
+     "materialized_s": 0.04172624088823795,
+     "rows": 1
+    },
+    "s08": {
+     "inline_s": 0.7250422639772296,
+     "materialized_s": 0.04176266957074404,
+     "rows": 1
+    },
+    "s09": {
+     "inline_s": 0.7250735219568014,
+     "materialized_s": 0.04167873412370682,
+     "rows": 1
+    },
+    "s10": {
+     "inline_s": 0.7251694872975349,
+     "materialized_s": 0.041708576027303934,
+     "rows": 1
+    },
+    "s11": {
+     "inline_s": 0.7258337778039277,
+     "materialized_s": 0.04184514516964555,
+     "rows": 1
+    },
+    "s12": {
+     "inline_s": 0.7334255748428404,
+     "materialized_s": 0.0417207102291286,
+     "rows": 1
+    },
+    "s13": {
+     "inline_s": 0.7170800999738276,
+     "materialized_s": 0.04092534724622965,
+     "rows": 1
+    },
+    "s14": {
+     "inline_s": 0.7250747377984226,
+     "materialized_s": 0.04173630103468895,
+     "rows": 1
+    },
+    "s15": {
+     "inline_s": 0.7250909684225917,
+     "materialized_s": 0.033419779036194086,
+     "rows": 1
+    },
+    "s16": {
+     "inline_s": 0.7166743599809706,
+     "materialized_s": 0.0447490899823606,
+     "rows": 1
+    }
+   },
+   "totals": {
+    "1": {
+     "inline": 0.8000834011472762,
+     "materialize": 0.8587065143510699,
+     "winner": "inline"
+    },
+    "2": {
+     "inline": 1.5417344723828137,
+     "materialize": 0.9004972204566002,
+     "winner": "materialize"
+    },
+    "3": {
+     "inline": 2.266779024619609,
+     "materialize": 0.9421355496160686,
+     "winner": "materialize"
+    },
+    "4": {
+     "inline": 3.000210925936699,
+     "materialize": 0.983927353285253,
+     "winner": "materialize"
+    },
+    "5": {
+     "inline": 3.7251780298538506,
+     "materialize": 1.0256216302514076,
+     "winner": "materialize"
+    },
+    "6": {
+     "inline": 4.458514575846493,
+     "materialize": 1.0673175090923905,
+     "winner": "materialize"
+    },
+    "7": {
+     "inline": 5.179608599748462,
+     "materialize": 1.1090437499806285,
+     "winner": "materialize"
+    },
+    "8": {
+     "inline": 5.904650863725692,
+     "materialize": 1.1508064195513725,
+     "winner": "materialize"
+    },
+    "9": {
+     "inline": 6.6297243856824934,
+     "materialize": 1.1924851536750793,
+     "winner": "materialize"
+    },
+    "10": {
+     "inline": 7.354893872980028,
+     "materialize": 1.2341937297023833,
+     "winner": "materialize"
+    },
+    "11": {
+     "inline": 8.080727650783956,
+     "materialize": 1.2760388748720288,
+     "winner": "materialize"
+    },
+    "12": {
+     "inline": 8.814153225626796,
+     "materialize": 1.3177595851011574,
+     "winner": "materialize"
+    },
+    "13": {
+     "inline": 9.531233325600624,
+     "materialize": 1.358684932347387,
+     "winner": "materialize"
+    },
+    "14": {
+     "inline": 10.256308063399047,
+     "materialize": 1.400421233382076,
+     "winner": "materialize"
+    },
+    "15": {
+     "inline": 10.981399031821638,
+     "materialize": 1.4338410124182701,
+     "winner": "materialize"
+    },
+    "16": {
+     "inline": 11.698073391802609,
+     "materialize": 1.4785901024006307,
+     "winner": "materialize"
+    }
+   }
+  },
+  {
+   "project": "m04_small_poor_expensive",
+   "view": "a",
+   "readings": 59986052,
+   "scan_s": 0.2790525075979531,
+   "a_rows": 100000,
+   "a_fraction": 0.0016670542011999723,
+   "a_compute_s": 3.7378950202837586,
+   "a_ctas_s": 3.9753121719695628,
+   "sinks": {
+    "s01": {
+     "inline_s": 4.52092437306419,
+     "materialized_s": 0.04164544213563204,
+     "rows": 1
+    },
+    "s02": {
+     "inline_s": 4.3260346837341785,
+     "materialized_s": 0.041681026108562946,
+     "rows": 1
+    },
+    "s03": {
+     "inline_s": 4.308481254149228,
+     "materialized_s": 0.041665488854050636,
+     "rows": 1
+    },
+    "s04": {
+     "inline_s": 4.308386125136167,
+     "materialized_s": 0.041707920376211405,
+     "rows": 1
+    },
+    "s05": {
+     "inline_s": 4.3168314872309566,
+     "materialized_s": 0.04170529684051871,
+     "rows": 1
+    },
+    "s06": {
+     "inline_s": 4.310000337194651,
+     "materialized_s": 0.04165270086377859,
+     "rows": 1
+    },
+    "s07": {
+     "inline_s": 4.308478801976889,
+     "materialized_s": 0.04172834474593401,
+     "rows": 1
+    },
+    "s08": {
+     "inline_s": 4.316617584787309,
+     "materialized_s": 0.04175503831356764,
+     "rows": 1
+    },
+    "s09": {
+     "inline_s": 4.316732137929648,
+     "materialized_s": 0.041769839357584715,
+     "rows": 1
+    },
+    "s10": {
+     "inline_s": 4.291759592946619,
+     "materialized_s": 0.05364819569513202,
+     "rows": 1
+    },
+    "s11": {
+     "inline_s": 4.3085751459002495,
+     "materialized_s": 0.0564890350215137,
+     "rows": 1
+    },
+    "s12": {
+     "inline_s": 4.31581254163757,
+     "materialized_s": 0.05005939071998,
+     "rows": 1
+    },
+    "s13": {
+     "inline_s": 4.399027945008129,
+     "materialized_s": 0.04182733502238989,
+     "rows": 1
+    },
+    "s14": {
+     "inline_s": 4.307413982227445,
+     "materialized_s": 0.04186622006818652,
+     "rows": 1
+    },
+    "s15": {
+     "inline_s": 4.315728007815778,
+     "materialized_s": 0.050115992315113544,
+     "rows": 1
+    },
+    "s16": {
+     "inline_s": 4.3415844682604074,
+     "materialized_s": 0.050017806235700846,
+     "rows": 1
+    }
+   },
+   "totals": {
+    "1": {
+     "inline": 4.56256190687418,
+     "materialize": 4.016957614105195,
+     "winner": "materialize"
+    },
+    "2": {
+     "inline": 8.888596590608358,
+     "materialize": 4.058638640213758,
+     "winner": "materialize"
+    },
+    "3": {
+     "inline": 13.197077844757587,
+     "materialize": 4.100304129067808,
+     "winner": "materialize"
+    },
+    "4": {
+     "inline": 17.505463969893754,
+     "materialize": 4.14201204944402,
+     "winner": "materialize"
+    },
+    "5": {
+     "inline": 21.82229545712471,
+     "materialize": 4.1837173462845385,
+     "winner": "materialize"
+    },
+    "6": {
+     "inline": 26.13229579431936,
+     "materialize": 4.225370047148317,
+     "winner": "materialize"
+    },
+    "7": {
+     "inline": 30.44077459629625,
+     "materialize": 4.267098391894251,
+     "winner": "materialize"
+    },
+    "8": {
+     "inline": 34.75739218108356,
+     "materialize": 4.308853430207819,
+     "winner": "materialize"
+    },
+    "9": {
+     "inline": 39.07412431901321,
+     "materialize": 4.3506232695654035,
+     "winner": "materialize"
+    },
+    "10": {
+     "inline": 43.36588391195983,
+     "materialize": 4.4042714652605355,
+     "winner": "materialize"
+    },
+    "11": {
+     "inline": 47.674459057860076,
+     "materialize": 4.460760500282049,
+     "winner": "materialize"
+    },
+    "12": {
+     "inline": 51.990271599497646,
+     "materialize": 4.510819891002029,
+     "winner": "materialize"
+    },
+    "13": {
+     "inline": 56.389299544505775,
+     "materialize": 4.552647226024419,
+     "winner": "materialize"
+    },
+    "14": {
+     "inline": 60.69671352673322,
+     "materialize": 4.594513446092606,
+     "winner": "materialize"
+    },
+    "15": {
+     "inline": 65.012441534549,
+     "materialize": 4.644629438407719,
+     "winner": "materialize"
+    },
+    "16": {
+     "inline": 69.3540260028094,
+     "materialize": 4.69464724464342,
+     "winner": "materialize"
+    }
+   }
+  },
+  {
+   "project": "m05_large_well_cheap",
+   "view": "a",
+   "readings": 59986052,
+   "scan_s": 0.26084265019744635,
+   "a_rows": 59986052,
+   "a_fraction": 1.0,
+   "a_compute_s": 0.3781902464106679,
+   "a_ctas_s": 8.5790880699642,
+   "sinks": {
+    "s01": {
+     "inline_s": 0.17666118731722236,
+     "materialized_s": 0.06345315789803863,
+     "rows": 1
+    },
+    "s02": {
+     "inline_s": 0.17335548298433423,
+     "materialized_s": 0.0584160671569407,
+     "rows": 1
+    },
+    "s03": {
+     "inline_s": 0.1684197997674346,
+     "materialized_s": 0.05842649610713124,
+     "rows": 1
+    },
+    "s04": {
+     "inline_s": 0.17509017093107104,
+     "materialized_s": 0.05842388281598687,
+     "rows": 1
+    },
+    "s05": {
+     "inline_s": 0.18021315103396773,
+     "materialized_s": 0.05835037771612406,
+     "rows": 1
+    },
+    "s06": {
+     "inline_s": 0.1836032527498901,
+     "materialized_s": 0.0584011347964406,
+     "rows": 1
+    },
+    "s07": {
+     "inline_s": 0.17506420286372304,
+     "materialized_s": 0.058357019908726215,
+     "rows": 1
+    },
+    "s08": {
+     "inline_s": 0.17504245787858963,
+     "materialized_s": 0.058352157939225435,
+     "rows": 1
+    },
+    "s09": {
+     "inline_s": 0.1751612201333046,
+     "materialized_s": 0.05841644387692213,
+     "rows": 1
+    },
+    "s10": {
+     "inline_s": 0.17512678215280175,
+     "materialized_s": 0.05837557232007384,
+     "rows": 1
+    },
+    "s11": {
+     "inline_s": 0.1853281380608678,
+     "materialized_s": 0.058363256976008415,
+     "rows": 1
+    },
+    "s12": {
+     "inline_s": 0.18332221591845155,
+     "materialized_s": 0.058340572752058506,
+     "rows": 1
+    },
+    "s13": {
+     "inline_s": 0.1834806357510388,
+     "materialized_s": 0.05852286098524928,
+     "rows": 1
+    },
+    "s14": {
+     "inline_s": 0.17507776897400618,
+     "materialized_s": 0.05833263089880347,
+     "rows": 1
+    },
+    "s15": {
+     "inline_s": 0.17500883806496859,
+     "materialized_s": 0.05841755587607622,
+     "rows": 1
+    },
+    "s16": {
+     "inline_s": 0.1750281173735857,
+     "materialized_s": 0.058482106775045395,
+     "rows": 1
+    }
+   },
+   "totals": {
+    "1": {
+     "inline": 0.2274396256543696,
+     "materialize": 8.642541227862239,
+     "winner": "inline"
+    },
+    "2": {
+     "inline": 0.4007951086387038,
+     "materialize": 8.70095729501918,
+     "winner": "inline"
+    },
+    "3": {
+     "inline": 0.5692149084061384,
+     "materialize": 8.75938379112631,
+     "winner": "inline"
+    },
+    "4": {
+     "inline": 0.7443050793372095,
+     "materialize": 8.817807673942298,
+     "winner": "inline"
+    },
+    "5": {
+     "inline": 0.9245182303711772,
+     "materialize": 8.876158051658422,
+     "winner": "inline"
+    },
+    "6": {
+     "inline": 1.1081214831210673,
+     "materialize": 8.934559186454862,
+     "winner": "inline"
+    },
+    "7": {
+     "inline": 1.2831856859847903,
+     "materialize": 8.992916206363589,
+     "winner": "inline"
+    },
+    "8": {
+     "inline": 1.45822814386338,
+     "materialize": 9.051268364302814,
+     "winner": "inline"
+    },
+    "9": {
+     "inline": 1.6333893639966846,
+     "materialize": 9.109684808179736,
+     "winner": "inline"
+    },
+    "10": {
+     "inline": 1.8085161461494863,
+     "materialize": 9.16806038049981,
+     "winner": "inline"
+    },
+    "11": {
+     "inline": 1.993844284210354,
+     "materialize": 9.226423637475818,
+     "winner": "inline"
+    },
+    "12": {
+     "inline": 2.1771665001288056,
+     "materialize": 9.284764210227877,
+     "winner": "inline"
+    },
+    "13": {
+     "inline": 2.3606471358798444,
+     "materialize": 9.343287071213126,
+     "winner": "inline"
+    },
+    "14": {
+     "inline": 2.5357249048538506,
+     "materialize": 9.40161970211193,
+     "winner": "inline"
+    },
+    "15": {
+     "inline": 2.710733742918819,
+     "materialize": 9.460037257988006,
+     "winner": "inline"
+    },
+    "16": {
+     "inline": 2.885761860292405,
+     "materialize": 9.518519364763051,
+     "winner": "inline"
+    }
+   }
+  },
+  {
+   "project": "m06_large_well_expensive",
+   "view": "a",
+   "readings": 59986052,
+   "scan_s": 0.2578587979078293,
+   "a_rows": 59986052,
+   "a_fraction": 1.0,
+   "a_compute_s": 3.639460310805589,
+   "a_ctas_s": 18.24965905584395,
+   "sinks": {
+    "s01": {
+     "inline_s": 0.21671563107520342,
+     "materialized_s": 0.04389659920707345,
+     "rows": 1
+    },
+    "s02": {
+     "inline_s": 0.20004169875755906,
+     "materialized_s": 0.041722833178937435,
+     "rows": 1
+    },
+    "s03": {
+     "inline_s": 0.20854800706729293,
+     "materialized_s": 0.04063403606414795,
+     "rows": 1
+    },
+    "s04": {
+     "inline_s": 0.2001682287082076,
+     "materialized_s": 0.041693314909935,
+     "rows": 1
+    },
+    "s05": {
+     "inline_s": 0.19997032918035984,
+     "materialized_s": 0.041776908561587334,
+     "rows": 1
+    },
+    "s06": {
+     "inline_s": 0.20844740513712168,
+     "materialized_s": 0.03470934787765145,
+     "rows": 1
+    },
+    "s07": {
+     "inline_s": 0.19174859207123518,
+     "materialized_s": 0.0334864342585206,
+     "rows": 1
+    },
+    "s08": {
+     "inline_s": 0.18939206236973405,
+     "materialized_s": 0.0333636193536222,
+     "rows": 1
+    },
+    "s09": {
+     "inline_s": 0.1918472438119352,
+     "materialized_s": 0.03341553872451186,
+     "rows": 1
+    },
+    "s10": {
+     "inline_s": 0.19171848334372044,
+     "materialized_s": 0.033425366040319204,
+     "rows": 1
+    },
+    "s11": {
+     "inline_s": 0.1917104311287403,
+     "materialized_s": 0.033322003204375505,
+     "rows": 1
+    },
+    "s12": {
+     "inline_s": 0.1917488258332014,
+     "materialized_s": 0.033386400900781155,
+     "rows": 1
+    },
+    "s13": {
+     "inline_s": 0.19178120698779821,
+     "materialized_s": 0.04173721373081207,
+     "rows": 1
+    },
+    "s14": {
+     "inline_s": 0.18337146192789078,
+     "materialized_s": 0.03340202709659934,
+     "rows": 1
+    },
+    "s15": {
+     "inline_s": 0.19181967619806528,
+     "materialized_s": 0.03347425302490592,
+     "rows": 1
+    },
+    "s16": {
+     "inline_s": 0.19178914511576295,
+     "materialized_s": 0.03337132278829813,
+     "rows": 1
+    }
+   },
+   "totals": {
+    "1": {
+     "inline": 0.2606771499849856,
+     "materialize": 18.293555655051023,
+     "winner": "inline"
+    },
+    "2": {
+     "inline": 0.46071884874254465,
+     "materialize": 18.33527848822996,
+     "winner": "inline"
+    },
+    "3": {
+     "inline": 0.6692668558098376,
+     "materialize": 18.375912524294108,
+     "winner": "inline"
+    },
+    "4": {
+     "inline": 0.8694350845180452,
+     "materialize": 18.417605839204043,
+     "winner": "inline"
+    },
+    "5": {
+     "inline": 1.069405413698405,
+     "materialize": 18.45938274776563,
+     "winner": "inline"
+    },
+    "6": {
+     "inline": 1.2778528188355267,
+     "materialize": 18.494092095643282,
+     "winner": "inline"
+    },
+    "7": {
+     "inline": 1.4696014109067619,
+     "materialize": 18.527578529901803,
+     "winner": "inline"
+    },
+    "8": {
+     "inline": 1.658993473276496,
+     "materialize": 18.560942149255425,
+     "winner": "inline"
+    },
+    "9": {
+     "inline": 1.8508407170884311,
+     "materialize": 18.594357687979937,
+     "winner": "inline"
+    },
+    "10": {
+     "inline": 2.0425592004321516,
+     "materialize": 18.627783054020256,
+     "winner": "inline"
+    },
+    "11": {
+     "inline": 2.234269631560892,
+     "materialize": 18.66110505722463,
+     "winner": "inline"
+    },
+    "12": {
+     "inline": 2.4260184573940933,
+     "materialize": 18.694491458125412,
+     "winner": "inline"
+    },
+    "13": {
+     "inline": 2.6177996643818915,
+     "materialize": 18.736228671856225,
+     "winner": "inline"
+    },
+    "14": {
+     "inline": 2.8011711263097823,
+     "materialize": 18.769630698952824,
+     "winner": "inline"
+    },
+    "15": {
+     "inline": 2.9929908025078475,
+     "materialize": 18.80310495197773,
+     "winner": "inline"
+    },
+    "16": {
+     "inline": 3.1847799476236105,
+     "materialize": 18.836476274766028,
+     "winner": "inline"
+    }
+   }
+  },
+  {
+   "project": "m07_large_poor_cheap",
+   "view": "a",
+   "readings": 59986052,
+   "scan_s": 0.269170805811882,
+   "a_rows": 59986052,
+   "a_fraction": 1.0,
+   "a_compute_s": 0.3755413261242211,
+   "a_ctas_s": 8.047343922778964,
+   "sinks": {
+    "s01": {
+     "inline_s": 0.40012693870812654,
+     "materialized_s": 0.07943905983120203,
+     "rows": 1
+    },
+    "s02": {
+     "inline_s": 0.36674146819859743,
+     "materialized_s": 0.0750029762275517,
+     "rows": 1
+    },
+    "s03": {
+     "inline_s": 0.3886143518611789,
+     "materialized_s": 0.07510125869885087,
+     "rows": 1
+    },
+    "s04": {
+     "inline_s": 0.3501723767258227,
+     "materialized_s": 0.07506389589980245,
+     "rows": 1
+    },
+    "s05": {
+     "inline_s": 0.35320184379816055,
+     "materialized_s": 0.07503549102693796,
+     "rows": 1
+    },
+    "s06": {
+     "inline_s": 0.379001566208899,
+     "materialized_s": 0.07507858984172344,
+     "rows": 1
+    },
+    "s07": {
+     "inline_s": 0.35441474011167884,
+     "materialized_s": 0.07505815289914608,
+     "rows": 1
+    },
+    "s08": {
+     "inline_s": 0.39023439260199666,
+     "materialized_s": 0.07507591089233756,
+     "rows": 1
+    },
+    "s09": {
+     "inline_s": 0.354276177007705,
+     "materialized_s": 0.07509060436859727,
+     "rows": 1
+    },
+    "s10": {
+     "inline_s": 0.3679379690438509,
+     "materialized_s": 0.07509663794189692,
+     "rows": 1
+    },
+    "s11": {
+     "inline_s": 0.36669031996279955,
+     "materialized_s": 0.07508341735228896,
+     "rows": 1
+    },
+    "s12": {
+     "inline_s": 0.3832485838793218,
+     "materialized_s": 0.07508585415780544,
+     "rows": 1
+    },
+    "s13": {
+     "inline_s": 0.35739706130698323,
+     "materialized_s": 0.07504121214151382,
+     "rows": 1
+    },
+    "s14": {
+     "inline_s": 0.35086576733738184,
+     "materialized_s": 0.07508210884407163,
+     "rows": 1
+    },
+    "s15": {
+     "inline_s": 0.3666487722657621,
+     "materialized_s": 0.07500957604497671,
+     "rows": 1
+    },
+    "s16": {
+     "inline_s": 0.35847555194050074,
+     "materialized_s": 0.07505448209121823,
+     "rows": 1
+    }
+   },
+   "totals": {
+    "1": {
+     "inline": 0.4420673749409616,
+     "materialize": 8.126782982610166,
+     "winner": "inline"
+    },
+    "2": {
+     "inline": 0.808808843139559,
+     "materialize": 8.201785958837718,
+     "winner": "inline"
+    },
+    "3": {
+     "inline": 1.197423195000738,
+     "materialize": 8.276887217536569,
+     "winner": "inline"
+    },
+    "4": {
+     "inline": 1.5475955717265606,
+     "materialize": 8.351951113436371,
+     "winner": "inline"
+    },
+    "5": {
+     "inline": 1.9007974155247211,
+     "materialize": 8.426986604463309,
+     "winner": "inline"
+    },
+    "6": {
+     "inline": 2.27979898173362,
+     "materialize": 8.502065194305032,
+     "winner": "inline"
+    },
+    "7": {
+     "inline": 2.634213721845299,
+     "materialize": 8.577123347204179,
+     "winner": "inline"
+    },
+    "8": {
+     "inline": 3.0244481144472957,
+     "materialize": 8.652199258096516,
+     "winner": "inline"
+    },
+    "9": {
+     "inline": 3.3787242914550006,
+     "materialize": 8.727289862465113,
+     "winner": "inline"
+    },
+    "10": {
+     "inline": 3.7466622604988515,
+     "materialize": 8.80238650040701,
+     "winner": "inline"
+    },
+    "11": {
+     "inline": 4.113352580461651,
+     "materialize": 8.8774699177593,
+     "winner": "inline"
+    },
+    "12": {
+     "inline": 4.496601164340973,
+     "materialize": 8.952555771917105,
+     "winner": "inline"
+    },
+    "13": {
+     "inline": 4.853998225647956,
+     "materialize": 9.027596984058619,
+     "winner": "inline"
+    },
+    "14": {
+     "inline": 5.204863992985338,
+     "materialize": 9.10267909290269,
+     "winner": "inline"
+    },
+    "15": {
+     "inline": 5.5715127652511,
+     "materialize": 9.177688668947667,
+     "winner": "inline"
+    },
+    "16": {
+     "inline": 5.929988317191601,
+     "materialize": 9.252743151038885,
+     "winner": "inline"
+    }
+   }
+  },
+  {
+   "project": "m08_large_poor_expensive",
+   "view": "a",
+   "readings": 59986052,
+   "scan_s": 0.2593597280792892,
+   "a_rows": 59986052,
+   "a_fraction": 1.0,
+   "a_compute_s": 3.636770639102906,
+   "a_ctas_s": 16.77049490623176,
+   "sinks": {
+    "s01": {
+     "inline_s": 4.366196885239333,
+     "materialized_s": 0.11086107883602381,
+     "rows": 1
+    },
+    "s02": {
+     "inline_s": 4.199891278054565,
+     "materialized_s": 0.10838639503344893,
+     "rows": 1
+    },
+    "s03": {
+     "inline_s": 4.208284758962691,
+     "materialized_s": 0.10844978224486113,
+     "rows": 1
+    },
+    "s04": {
+     "inline_s": 4.214540629182011,
+     "materialized_s": 0.10838903114199638,
+     "rows": 1
+    },
+    "s05": {
+     "inline_s": 4.191992594394833,
+     "materialized_s": 0.10840624617412686,
+     "rows": 1
+    },
+    "s06": {
+     "inline_s": 4.235853668302298,
+     "materialized_s": 0.11207884876057506,
+     "rows": 1
+    },
+    "s07": {
+     "inline_s": 4.20842454303056,
+     "materialized_s": 0.10899543296545744,
+     "rows": 1
+    },
+    "s08": {
+     "inline_s": 4.207251590676606,
+     "materialized_s": 0.10847108624875546,
+     "rows": 1
+    },
+    "s09": {
+     "inline_s": 4.215775372926146,
+     "materialized_s": 0.10838711308315396,
+     "rows": 1
+    },
+    "s10": {
+     "inline_s": 4.207347428891808,
+     "materialized_s": 0.10838632378727198,
+     "rows": 1
+    },
+    "s11": {
+     "inline_s": 4.229304499924183,
+     "materialized_s": 0.10844384413212538,
+     "rows": 1
+    },
+    "s12": {
+     "inline_s": 4.24992203572765,
+     "materialized_s": 0.10834515700116754,
+     "rows": 1
+    },
+    "s13": {
+     "inline_s": 4.207015936728567,
+     "materialized_s": 0.10832309676334262,
+     "rows": 1
+    },
+    "s14": {
+     "inline_s": 4.24912442965433,
+     "materialized_s": 0.10845312802121043,
+     "rows": 1
+    },
+    "s15": {
+     "inline_s": 4.183499488979578,
+     "materialized_s": 0.10832891426980495,
+     "rows": 1
+    },
+    "s16": {
+     "inline_s": 4.190741795115173,
+     "materialized_s": 0.10831776028499007,
+     "rows": 1
+    }
+   },
+   "totals": {
+    "1": {
+     "inline": 4.40375612815842,
+     "materialize": 16.881355985067785,
+     "winner": "inline"
+    },
+    "2": {
+     "inline": 8.603647406212986,
+     "materialize": 16.989742380101234,
+     "winner": "inline"
+    },
+    "3": {
+     "inline": 12.811932165175676,
+     "materialize": 17.098192162346095,
+     "winner": "inline"
+    },
+    "4": {
+     "inline": 17.026472794357687,
+     "materialize": 17.20658119348809,
+     "winner": "inline"
+    },
+    "5": {
+     "inline": 21.21846538875252,
+     "materialize": 17.314987439662218,
+     "winner": "materialize"
+    },
+    "6": {
+     "inline": 25.454319057054818,
+     "materialize": 17.427066288422793,
+     "winner": "materialize"
+    },
+    "7": {
+     "inline": 29.662743600085378,
+     "materialize": 17.53606172138825,
+     "winner": "materialize"
+    },
+    "8": {
+     "inline": 33.86999519076198,
+     "materialize": 17.644532807637006,
+     "winner": "materialize"
+    },
+    "9": {
+     "inline": 38.08577056368813,
+     "materialize": 17.75291992072016,
+     "winner": "materialize"
+    },
+    "10": {
+     "inline": 42.29311799257994,
+     "materialize": 17.861306244507432,
+     "winner": "materialize"
+    },
+    "11": {
+     "inline": 46.52242249250412,
+     "materialize": 17.969750088639557,
+     "winner": "materialize"
+    },
+    "12": {
+     "inline": 50.77234452823177,
+     "materialize": 18.078095245640725,
+     "winner": "materialize"
+    },
+    "13": {
+     "inline": 54.97936046496034,
+     "materialize": 18.186418342404068,
+     "winner": "materialize"
+    },
+    "14": {
+     "inline": 59.22848489461467,
+     "materialize": 18.294871470425278,
+     "winner": "materialize"
+    },
+    "15": {
+     "inline": 63.411984383594245,
+     "materialize": 18.403200384695083,
+     "winner": "materialize"
+    },
+    "16": {
+     "inline": 67.60272617870942,
+     "materialize": 18.511518144980073,
+     "winner": "materialize"
+    }
+   }
+  }
+ ]
+}
