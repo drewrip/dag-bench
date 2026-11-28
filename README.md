@@ -37,7 +37,7 @@ The queries are generated from these templates (in `utils/micro_gen.py`). `commo
 `common_node.sql`. Lines marked `[expensive]` or `[small]` are present only for that option:
 
 ```sql
-{{ config(materialized='view') }}
+{{ config(materialized=dagbench_micro_common_materialization()) }}   -- view unless micro_common: table
 with core as (
     select l.l_suppkey as supplier_no, l.l_orderkey, l.l_linenumber, o.o_orderdate,
            cast(l.l_extendedprice * (1 - l.l_discount) as double precision) as revenue
@@ -78,11 +78,27 @@ The sink filter is on `common_node`'s group and partition key, so it can always 
 DAGBENCH_MICRO_SINKS=5 dbt build            # enable sink_1..sink_5 (1..16, default 3)
 dbt build --vars '{micro_sinks: 5}'         # same, as a dbt var (overrides the env var)
 python prepare.py 10 --micro-sinks 5        # prepare all projects with 5 sinks each
+DAGBENCH_MICRO_COMMON=table dbt build       # materialize common_node as a table (view|table, default view)
+dbt build --vars '{micro_common: table}'    # same, as a dbt var (overrides the env var)
 ```
 
 Disabled sinks, and their tests, drop out of the manifest entirely. The data comes from DuckDB's `tpch` extension (`utils/tpch_data.py`), cached as `dbgen/.cache/tpch_sf<sf>.duckdb`. Here `sf` is the TPC-H scale factor: `lineitem` has ~6M rows per unit.
 
 Don't edit the generated projects. Edit `utils/micro_gen.py` and run `python -m utils.micro_gen`. `python -m utils.micro_measure` times inline vs materialized on DuckDB for every N, and `python -m utils.micro_report` renders `micros_report.html`. The report explains how each case is built and shows the evidence for its placement.
+
+### End-to-end sweep (`utils/micro_bench.py`)
+
+`micro_bench` runs every micro end to end with `dbt run` over a grid of DuckDB and DAG settings: memory_limit (`--mem`, GB), DuckDB threads (`--threads`), `common_node` view or table (`--common`), N (`--sinks`) and TPC-H scale (`--sf`), with `--reps` repeats per cell (charts use the median). The defaults are `--sf 10 --mem 32 --threads 16 --common view table --sinks 2 3 16 --reps 3`; the full grid is `--sf 1 10 --mem 2 8 32 --threads 8 16 32 --sinks 2-16`. dbt runs with `--threads N+1`, so every ready model runs at once and DuckDB's `threads` is the only limit. Each run gets a fresh sandbox: an empty `warehouse.duckdb` whose `lineitem`/`orders` are views over the read-only TPC-H cache, and a generated profile whose dbt-duckdb plugin (`utils/micro_bench_plugin.py`) turns on DuckDB's query and metrics log.
+
+```sh
+python -m utils.micro_bench run --dry-run                            # run count + up-front time estimate
+python -m utils.micro_bench run --pilot 40                           # 40 balanced cells per sf, to calibrate the ETA
+python -m utils.micro_bench run [--dataset data/micro_bench/main]    # default grid; rerun to resume (--retry-failed, --max-hours H)
+python -m utils.micro_bench status data/micro_bench/main             # progress, current run, ETA (works while `run` is live)
+python -m utils.micro_bench viz data/micro_bench/main                # charts + index.html in <dataset>/viz (incl. predictors.png)
+```
+
+A dataset directory (under the gitignored `data/`) holds `meta.json` (grid, host, versions), `runs.jsonl` (one line per run: status ok/oom/error/timeout, `dag_s` = DAG makespan from run_results.json, dbt elapsed, wall time, peak RSS, the ETA's prediction), `models.jsonl` (one line per model per run: dbt timings, row counts, and DuckDB's CPU_TIME, LATENCY, memory, spill and I/O metrics of the model's main statement) and `progress.json` (the heartbeat `status` reads). Runs are appended one at a time, so an interrupted sweep resumes where it stopped. `.venv/bin/python -m unittest utils.test_micro_bench` tests the grid, the resume logic and the ETA estimator.
 
 ## Numeric types
 

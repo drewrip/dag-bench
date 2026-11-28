@@ -21,3 +21,19 @@
 {% macro dagbench_micro_sink_enabled(k) -%}
 {{ return(dagbench_micro_sinks() >= k) }}
 {%- endmacro %}
+
+{#
+  Materialization of common_node (utils/micro_bench.py sweeps it):
+
+    dbt run --vars '{micro_common: table}'    # or DAGBENCH_MICRO_COMMON=table
+
+  Must be `view` (default) or `table`. common_node starts with
+    {{ config(materialized=dagbench_micro_common_materialization()) }}
+#}
+{% macro dagbench_micro_common_materialization() -%}
+{%- set raw = var('micro_common', env_var('DAGBENCH_MICRO_COMMON', 'view')) | string | trim | lower -%}
+{%- if raw not in ('view', 'table') -%}
+{{ exceptions.raise_compiler_error("micro_common / DAGBENCH_MICRO_COMMON must be 'view' or 'table', got '" ~ raw ~ "'") }}
+{%- endif -%}
+{{ return(raw) }}
+{%- endmacro %}

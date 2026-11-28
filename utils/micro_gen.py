@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Generates the microbenchmark projects m01..m08 (see README.md, Microbenchmarks).
 
-Every micro is one view `common_node` feeding sink tables sink_1..sink_16 (the first N enabled:
+Every micro is one view `common_node` (a table with DAGBENCH_MICRO_COMMON=table / var
+micro_common: table) feeding sink tables sink_1..sink_16 (the first N enabled:
 DAGBENCH_MICRO_SINKS / var micro_sinks, default 3; macros/dagbench/micro_sinks.sql).
 All views derive from TPC-H Q15, the one TPC-H query built on a view
 (`revenue0`, per-supplier revenue) that is read more than once:
@@ -53,7 +54,7 @@ ROLLING = """select *,
 
 
 def view_sql(size: str, cost: str) -> str:
-    head = "{{ config(materialized='view') }}\n"
+    head = "{{ config(materialized=dagbench_micro_common_materialization()) }}\n"
     ctes = [f"core as (\n    {CORE}\n)"]
     rows = "core"
     if cost == "expensive":

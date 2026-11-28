@@ -1,4 +1,4 @@
-{{ config(materialized='view') }}
+{{ config(materialized=dagbench_micro_common_materialization()) }}
 with core as (
     select l.l_suppkey as supplier_no, l.l_orderkey, l.l_linenumber, o.o_orderdate,
            cast(l.l_extendedprice * (1 - l.l_discount) as double precision) as revenue
